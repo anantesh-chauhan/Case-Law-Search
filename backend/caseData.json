@@ -1,0 +1,364 @@
+{
+  "cases": [
+    {
+      "id": 1,
+      "caseName": "State of Maharashtra v. Rajesh Kumar",
+      "citation": "2023 SCC 45",
+      "court": "Supreme Court of India",
+      "year": 2023,
+      "date": "2023-03-15",
+      "judges": ["Justice D.Y. Chandrachud", "Justice P.S. Narasimha", "Justice J.B. Pardiwala"],
+      "keywords": ["bail", "criminal procedure", "custody", "preventive detention"],
+      "summary": "Landmark judgment on bail conditions and preventive detention establishing comprehensive guidelines for judicial discretion.",
+      "facts": "The petitioner was arrested under various sections of the Indian Penal Code for alleged involvement in a financial fraud case. The trial court and High Court had rejected the bail application citing the gravity of the offense and flight risk. The Supreme Court examined the principles governing bail in economic offenses.",
+      "legalIssues": [
+        "Whether economic offenses warrant stricter bail conditions",
+        "Scope of judicial discretion in preventive detention cases",
+        "Balance between individual liberty and public interest"
+      ],
+      "judgment": "The Supreme Court held that while economic offenses are serious, blanket denial of bail is not justified. The Court established a test of 'triple test' - likelihood of fleeing, tampering with evidence, and influencing witnesses. Bail was granted with stringent conditions including surrender of passport and regular reporting to police.",
+      "ratio": "Economic offense alone cannot be ground for denying bail if flight risk can be minimized through appropriate conditions.",
+      "precedents": [
+        "Sanjay Chandra v. CBI (2012)",
+        "P. Chidambaram v. Directorate of Enforcement (2019)"
+      ],
+      "citedIn": [
+        "Aryan Khan v. NCB (2023)",
+        "Vijay Mallya bail proceedings (2023)"
+      ],
+      "legalPrinciples": [
+        "Right to personal liberty under Article 21",
+        "Presumption of innocence until proven guilty",
+        "Bail is rule, jail is exception"
+      ],
+      "sections": ["Section 437 CrPC", "Section 439 CrPC", "Article 21 Constitution"],
+      "category": "Criminal Law",
+      "status": "Final",
+      "importance": "High"
+    },
+    {
+      "id": 2,
+      "caseName": "Rajesh Singh v. State of UP",
+      "citation": "2022 AIR 234",
+      "court": "Allahabad High Court",
+      "year": 2022,
+      "date": "2022-08-22",
+      "judges": ["Justice Rajesh Bindal", "Justice J.J. Munir"],
+      "keywords": ["FIR", "investigation", "police powers", "cognizable offense"],
+      "summary": "Important case defining the scope of FIR registration and police investigation procedures under CrPC.",
+      "facts": "The petitioner approached the police station to file an FIR regarding theft of his vehicle. The police refused to register the FIR claiming lack of jurisdiction and insufficient evidence. The matter reached High Court through a writ petition challenging police inaction.",
+      "legalIssues": [
+        "Mandatory nature of FIR registration for cognizable offenses",
+        "Police discretion in investigation",
+        "Remedies against police inaction"
+      ],
+      "judgment": "The High Court held that police have no discretion in registering FIR for cognizable offenses. The Court directed immediate registration of FIR and proper investigation. Compensation of ₹25,000 was awarded to petitioner for mental harassment caused by police inaction.",
+      "ratio": "Police cannot refuse to register FIR for cognizable offense on ground of lack of jurisdiction or prima facie case.",
+      "precedents": [
+        "Lalita Kumari v. Government of UP (2014)",
+        "State of Haryana v. Bhajan Lal (1992)"
+      ],
+      "citedIn": [
+        "Ram Kumar v. State of Bihar (2023)",
+        "Domestic Violence FIR cases (2022-2023)"
+      ],
+      "legalPrinciples": [
+        "Mandatory registration of cognizable offense",
+        "Police accountability in investigation",
+        "Access to justice"
+      ],
+      "sections": ["Section 154 CrPC", "Section 156 CrPC", "Section 190 CrPC"],
+      "category": "Criminal Procedure",
+      "status": "Final",
+      "importance": "Medium"
+    },
+    {
+      "id": 3,
+      "caseName": "Kumar v. Commissioner of Police",
+      "citation": "2023 Cr.LJ 567",
+      "court": "Delhi High Court",
+      "year": 2023,
+      "date": "2023-05-10",
+      "judges": ["Justice Dinesh Kumar Sharma", "Justice Anoop Kumar Mendiratta"],
+      "keywords": ["custody", "detention", "fundamental rights", "police custody"],
+      "summary": "Judicial guidelines on custodial rights and detention procedures establishing safeguards against custodial torture.",
+      "facts": "The petitioner was illegally detained by police for 72 hours without any FIR or arrest memo. During detention, he was allegedly tortured to extract confession. A habeas corpus petition was filed challenging the illegal detention.",
+      "legalIssues": [
+        "Rights of person in police custody",
+        "Safeguards against custodial torture",
+        "Procedure for arrest and detention"
+      ],
+      "judgment": "The Delhi High Court issued comprehensive guidelines for police custody including mandatory medical examination, legal aid, and family notification. The Court also directed installation of CCTV cameras in police stations and award of ₹5 lakh compensation for illegal detention.",
+      "ratio": "Any detention beyond 24 hours without judicial approval is illegal and violates Article 21 and 22 of Constitution.",
+      "precedents": [
+        "D.K. Basu v. State of West Bengal (1997)",
+        "Joginder Kumar v. State of UP (1994)"
+      ],
+      "citedIn": [
+        "Various custodial death cases (2023)",
+        "Police reform litigation"
+      ],
+      "legalPrinciples": [
+        "Right to life and personal liberty",
+        "Protection against arbitrary arrest",
+        "Right to legal aid"
+      ],
+      "sections": ["Article 21, 22 Constitution", "Section 41, 56 CrPC", "Section 330, 331 IPC"],
+      "category": "Constitutional Law",
+      "status": "Final",
+      "importance": "High"
+    },
+    {
+      "id": 4,
+      "caseName": "State v. Priya Sharma",
+      "citation": "2021 SCC 89",
+      "court": "Supreme Court of India",
+      "year": 2021,
+      "date": "2021-11-18",
+      "judges": ["Justice U.U. Lalit", "Justice S. Ravindra Bhat", "Justice Bela M. Trivedi"],
+      "keywords": ["bail", "women", "special circumstances", "gender justice"],
+      "summary": "Special considerations for bail in cases involving women defendants emphasizing gender-sensitive approach.",
+      "facts": "A woman was charged with abetment of suicide of her daughter-in-law and denied bail by trial court and High Court. The Supreme Court examined whether special considerations should apply to women in bail matters considering their vulnerability in custodial settings.",
+      "legalIssues": [
+        "Gender-sensitive bail considerations",
+        "Special protection for women in criminal justice system",
+        "Balancing societal interest with women's rights"
+      ],
+      "judgment": "The Supreme Court held that courts must consider special circumstances of women defendants including family responsibilities, vulnerability in custody, and social stigma. Bail was granted with conditions to ensure trial attendance while protecting defendant's dignity and safety.",
+      "ratio": "Gender-sensitive approach requires special consideration for women's bail applications without compromising justice delivery.",
+      "precedents": [
+        "Geetha Hariharan v. RBI (1999)",
+        "Vishakha v. State of Rajasthan (1997)"
+      ],
+      "citedIn": [
+        "Women domestic violence cases (2022-2023)",
+        "Gender justice advocacy"
+      ],
+      "legalPrinciples": [
+        "Gender equality and justice",
+        "Special protection for vulnerable groups",
+        "Dignity of women in criminal justice"
+      ],
+      "sections": ["Article 14, 15, 21 Constitution", "Section 437, 439 CrPC"],
+      "category": "Gender Justice",
+      "status": "Final",
+      "importance": "High"
+    },
+    {
+      "id": 5,
+      "caseName": "Ram Mohan v. State of Bihar",
+      "citation": "2022 Patna HC 123",
+      "court": "Patna High Court",
+      "year": 2022,
+      "date": "2022-06-14",
+      "judges": ["Justice Chakradhari Sharan Singh", "Justice Partha Sarthy"],
+      "keywords": ["FIR", "quashing", "jurisdiction", "abuse of process"],
+      "summary": "Guidelines for quashing of FIR and jurisdictional issues in criminal proceedings.",
+      "facts": "Multiple FIRs were registered against the petitioner in different states for the same incident. The petitioner sought quashing of subsequent FIRs claiming abuse of legal process and forum shopping by complainant.",
+      "legalIssues": [
+        "Quashing of multiple FIRs for same incident",
+        "Abuse of legal process",
+        "Territorial jurisdiction in criminal cases"
+      ],
+      "judgment": "The Patna High Court quashed subsequent FIRs holding that multiple FIRs for same incident amount to abuse of process. The Court established guidelines for transfer of cases and consolidation of proceedings to prevent harassment of accused.",
+      "ratio": "Multiple FIRs for same incident without material difference in facts constitute abuse of legal process.",
+      "precedents": [
+        "T.T. Antony v. State of Kerala (2001)",
+        "State of Andhra Pradesh v. Punati Ramulu (1993)"
+      ],
+      "citedIn": [
+        "Multi-state crime cases (2023)",
+        "Cybercrime jurisdiction disputes"
+      ],
+      "legalPrinciples": [
+        "Prevention of double jeopardy",
+        "Fair trial and due process",
+        "Efficient judicial administration"
+      ],
+      "sections": ["Section 482 CrPC", "Section 162 CrPC", "Article 20(2) Constitution"],
+      "category": "Criminal Procedure",
+      "status": "Final",
+      "importance": "Medium"
+    },
+    {
+      "id": 6,
+      "caseName": "Amit Verma v. CBI",
+      "citation": "2023 Delhi HC 456",
+      "court": "Delhi High Court",
+      "year": 2023,
+      "date": "2023-01-25",
+      "judges": ["Justice Yashwant Varma", "Justice Purushaindra Kumar Kaurav"],
+      "keywords": ["investigation", "custody", "evidence", "CBI powers"],
+      "summary": "Standards for custodial investigation and evidence collection by premier investigation agencies.",
+      "facts": "The CBI sought custodial interrogation of a high-profile accused in a corruption case. The accused challenged the necessity of custodial interrogation claiming adequate materials already available and risk of coercion.",
+      "legalIssues": [
+        "Standards for granting custodial interrogation",
+        "CBI's special powers and limitations",
+        "Protection against coercive investigation"
+      ],
+      "judgment": "The Delhi High Court laid down strict guidelines for custodial interrogation including video recording, legal assistance, and medical monitoring. Court emphasized that custodial interrogation should be last resort and granted only when absolutely necessary for truth discovery.",
+      "ratio": "Custodial interrogation by investigation agencies must be based on compelling necessity with adequate safeguards.",
+      "precedents": [
+        "Arnesh Kumar v. State of Bihar (2014)",
+        "Nandini Satpathy v. P.L. Dani (1978)"
+      ],
+      "citedIn": [
+        "High-profile corruption cases (2023)",
+        "Investigation procedure reforms"
+      ],
+      "legalPrinciples": [
+        "Right against self-incrimination",
+        "Fair investigation procedures",
+        "Accountability of investigation agencies"
+      ],
+      "sections": ["Article 20(3) Constitution", "Section 161, 164 CrPC", "CBI Manual"],
+      "category": "Investigation Law",
+      "status": "Final",
+      "importance": "High"
+    },
+    {
+      "id": 7,
+      "caseName": "State of Tamil Nadu v. John",
+      "citation": "2022 Madras HC 789",
+      "court": "Madras High Court",
+      "year": 2022,
+      "date": "2022-09-30",
+      "judges": ["Justice M. Sundar", "Justice Krishnan Ramasamy"],
+      "keywords": ["bail", "anticipatory", "conditions", "pre-arrest"],
+      "summary": "Principles governing anticipatory bail and its conditions in serious criminal cases.",
+      "facts": "The petitioner sought anticipatory bail in a serious assault case claiming false implication and political vendetta. The prosecution opposed anticipatory bail citing severity of offense and evidence of premeditation.",
+      "legalIssues": [
+        "Scope of anticipatory bail in serious offenses",
+        "Conditions for pre-arrest bail",
+        "Balancing individual liberty with public order"
+      ],
+      "judgment": "The Madras High Court granted anticipatory bail with stringent conditions including cooperation with investigation, non-interference with witnesses, and restriction on leaving jurisdiction. Court emphasized that anticipatory bail is discretionary relief requiring careful consideration of all circumstances.",
+      "ratio": "Anticipatory bail can be granted even in serious cases if accused cooperates with investigation and appropriate conditions ensure trial integrity.",
+      "precedents": [
+        "Gurbaksh Singh Sibbia v. State of Punjab (1980)",
+        "Sushila Aggarwal v. State of NCT Delhi (2020)"
+      ],
+      "citedIn": [
+        "Political cases anticipatory bail (2023)",
+        "White-collar crime bail matters"
+      ],
+      "legalPrinciples": [
+        "Liberty as fundamental right",
+        "Presumption of innocence",
+        "Judicial discretion in bail matters"
+      ],
+      "sections": ["Section 438 CrPC", "Article 21 Constitution", "Bail guidelines"],
+      "category": "Criminal Law",
+      "status": "Final",
+      "importance": "Medium"
+    },
+    {
+      "id": 8,
+      "caseName": "Deepak Agarwal v. State",
+      "citation": "2021 MP HC 345",
+      "court": "Madhya Pradesh High Court",
+      "year": 2021,
+      "date": "2021-12-08",
+      "judges": ["Justice Sheel Nagu", "Justice Rajeev Kumar Shrivastava"],
+      "keywords": ["FIR", "false", "malicious prosecution", "compensation"],
+      "summary": "Protection against false FIR and malicious prosecution with guidelines for compensation.",
+      "facts": "The petitioner was falsely implicated in a cheating case by business rival who filed fabricated FIR with forged documents. After prolonged litigation, the accused was acquitted but suffered significant financial and reputational loss.",
+      "legalIssues": [
+        "Remedies against malicious prosecution",
+        "Compensation for false implication",
+        "Prevention of abuse of criminal law"
+      ],
+      "judgment": "The Madhya Pradesh High Court awarded ₹10 lakh compensation for malicious prosecution and directed registration of perjury case against false complainant. Court emphasized need for preliminary inquiry in commercial disputes to prevent criminal law misuse.",
+      "ratio": "False FIR and malicious prosecution warrant compensation and criminal action against complainant to deter misuse of criminal law.",
+      "precedents": [
+        "Kurukshetra University v. State of Haryana (1977)",
+        "Satya Pal Dang v. Union of India (1985)"
+      ],
+      "citedIn": [
+        "Commercial dispute criminal cases (2022-2023)",
+        "Compensation jurisprudence"
+      ],
+      "legalPrinciples": [
+        "Protection against harassment",
+        "Deterrent against false cases",
+        "Compensation for wrongful prosecution"
+      ],
+      "sections": ["Section 340 CrPC", "Section 182, 211 IPC", "Tort Law principles"],
+      "category": "Criminal Procedure",
+      "status": "Final",
+      "importance": "Medium"
+    },
+    {
+      "id": 9,
+      "caseName": "Maria D'Souza v. State of Goa",
+      "citation": "2023 Bombay HC 678",
+      "court": "Bombay High Court",
+      "year": 2023,
+      "date": "2023-07-12",
+      "judges": ["Justice M.S. Sonak", "Justice Kamal Khata"],
+      "keywords": ["custody", "rights", "women", "protection"],
+      "summary": "Rights of women in custody and special protections against gender-based violence in detention.",
+      "facts": "A woman activist was arrested during a peaceful protest and allegedly subjected to inappropriate treatment during police custody. The case highlighted lack of women police personnel and adequate facilities for women detainees.",
+      "legalIssues": [
+        "Rights of women in police custody",
+        "Gender-sensitive detention procedures",
+        "Accountability for custodial misconduct"
+      ],
+      "judgment": "The Bombay High Court issued comprehensive guidelines for women in custody including mandatory presence of women police during arrest, separate detention facilities, and medical examination by female doctors. Compensation of ₹3 lakh was awarded for custodial harassment.",
+      "ratio": "Women in custody have special rights requiring gender-sensitive procedures and adequate protection against harassment.",
+      "precedents": [
+        "Vishakha Guidelines (1997)",
+        "Sheela Barse v. State of Maharashtra (1983)"
+      ],
+      "citedIn": [
+        "Women activists detention cases (2023)",
+        "Police reform litigation"
+      ],
+      "legalPrinciples": [
+        "Gender equality in criminal justice",
+        "Special protection for vulnerable groups",
+        "Human dignity in detention"
+      ],
+      "sections": ["Article 21 Constitution", "Section 46 CrPC", "Women protection laws"],
+      "category": "Gender Justice",
+      "status": "Final",
+      "importance": "High"
+    },
+    {
+      "id": 10,
+      "caseName": "Arjun Reddy v. State of Telangana",
+      "citation": "2022 TS HC 901",
+      "court": "Telangana High Court",
+      "year": 2022,
+      "date": "2022-10-15",
+      "judges": ["Justice B. Vijaysen Reddy", "Justice Jukanti Anil Kumar"],
+      "keywords": ["bail", "economic offences", "considerations", "white collar crime"],
+      "summary": "Bail considerations in economic offences and white-collar crimes balancing public interest with individual liberty.",
+      "facts": "The petitioner, a chartered accountant, was accused of large-scale tax evasion and money laundering. Despite being first-time offender with clean record, bail was denied citing magnitude of economic loss to exchequer.",
+      "legalIssues": [
+        "Bail standards for economic offenses",
+        "Consideration of economic loss in bail decisions",
+        "White-collar crime detention policy"
+      ],
+      "judgment": "The Telangana High Court granted bail emphasizing that economic loss alone cannot justify prolonged detention without trial. Court balanced public interest with individual liberty while imposing conditions for asset disclosure and cooperation with investigation.",
+      "ratio": "Economic offense magnitude must be balanced with individual liberty rights and likelihood of trial completion within reasonable time.",
+      "precedents": [
+        "Y.S. Jagan Mohan Reddy v. CBI (2013)",
+        "Chandra Shekhar Joshi v. Union of India (2007)"
+      ],
+      "citedIn": [
+        "Corporate fraud bail cases (2023)",
+        "Economic offense jurisprudence"
+      ],
+      "legalPrinciples": [
+        "Right to speedy trial",
+        "Proportionality in bail decisions",
+        "Public interest vs individual liberty"
+      ],
+      "sections": ["Section 437, 439 CrPC", "PMLA provisions", "Article 21 Constitution"],
+      "category": "Economic Offense",
+      "status": "Final",
+      "importance": "Medium"
+    }
+  ]
+}
